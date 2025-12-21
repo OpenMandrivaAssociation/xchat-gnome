@@ -40,6 +40,11 @@ Patch1:		%{name}-0.18-config.patch
 Patch2:		xchat-gnome-0.26.1-depreciated-macros.patch
 Patch3:		xchat-gnome-0.26.1-link.patch
 Patch4:		xchat-gnome-0.26.1-libnotify-0.7.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	bison
 Buildrequires:	gtk+2-devel
 BuildRequires:	openssl-devel
